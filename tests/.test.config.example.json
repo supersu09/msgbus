@@ -1,0 +1,132 @@
+{
+  "_comment": "本文件是 tests/.test.config.json 的模板。复制为 .test.config.json 后，把 REPLACE_ME 改为真实值，并把对应通道的 enable 改为 true，集成测试才会执行（pytest -m integration）。",
+  "telegram": {
+    "enable": false,
+    "api_token": "REPLACE_ME",
+    "chat_id": "REPLACE_ME",
+    "title_template": "标题格式：{{MSG_TITLE}}",
+    "content_template": "这是发送的消息：{{MSG_CONTENT}}"
+  },
+  "email": {
+    "enable": false,
+    "host": "REPLACE_ME",
+    "port": 465,
+    "from_email": "REPLACE_ME",
+    "password": "REPLACE_ME",
+    "to_emails": "REPLACE_ME",
+    "title_template": "标题格式：{{MSG_TITLE}}",
+    "content_template": "这是发送的消息：{{MSG_CONTENT}}"
+  },
+  "bark": {
+    "enable": false,
+    "server": "REPLACE_ME",
+    "title_template": "标题格式：{{MSG_TITLE}}",
+    "content_template": "这是发送的消息：{{MSG_CONTENT}}"
+  },
+  "webhook": {
+    "enable": false,
+    "url": "REPLACE_ME",
+    "method": "POST",
+    "title_template": "标题格式：{{MSG_TITLE}}",
+    "content_template": "这是发送的消息：{{MSG_CONTENT}}"
+  },
+  "webhook_with_secret": {
+    "enable": false,
+    "url": "REPLACE_ME",
+    "method": "POST",
+    "secret": "REPLACE_ME",
+    "ssl_verify": false,
+    "body_template": "REPLACE_ME",
+    "title_template": "标题格式：{{MSG_TITLE}}",
+    "content_template": "这是发送的消息：{{MSG_CONTENT}}"
+  },
+  "url_scheme": {
+    "enable": false,
+    "url_template": "REPLACE_ME",
+    "title_template": "标题格式：{{MSG_TITLE}}",
+    "content_template": "这是发送的消息：{{MSG_CONTENT}}"
+  },
+  "socket_tcp": {
+    "enable": false,
+    "method": "TCP",
+    "address": "REPLACE_ME",
+    "port": 8889,
+    "msg_template": "REPLACE_ME",
+    "title_template": "标题格式：{{MSG_TITLE}}",
+    "content_template": "这是发送的消息：{{MSG_CONTENT}}"
+  },
+  "socket_udp": {
+    "enable": false,
+    "method": "UDP",
+    "address": "REPLACE_ME",
+    "port": 8890,
+    "msg_template": "REPLACE_ME",
+    "title_template": "标题格式：{{MSG_TITLE}}",
+    "content_template": "这是发送的消息：{{MSG_CONTENT}}"
+  },
+  "socket_mqtt": {
+    "enable": false,
+    "method": "MQTT",
+    "address": "REPLACE_ME",
+    "port": 1883,
+    "msg_template": "REPLACE_ME",
+    "out_message_topic": "REPLACE_ME",
+    "title_template": "标题格式：{{MSG_TITLE}}",
+    "content_template": "这是发送的消息：{{MSG_CONTENT}}"
+  },
+  "wework_robot": {
+    "enable": false,
+    "webhook": "REPLACE_ME",
+    "title_template": "标题格式：{{MSG_TITLE}}",
+    "content_template": "这是发送的消息：{{MSG_CONTENT}}"
+  },
+  "wework_agent": {
+    "enable": false,
+    "corp_id": "REPLACE_ME",
+    "agent_id": "REPLACE_ME",
+    "secret": "REPLACE_ME",
+    "to_user": "REPLACE_ME",
+    "title_template": "标题格式：{{MSG_TITLE}}",
+    "content_template": "这是发送的消息：{{MSG_CONTENT}}"
+  },
+  "feishu": {
+    "enable": false,
+    "webhook": "REPLACE_ME",
+    "secret": "REPLACE_ME",
+    "msg_type": "text",
+    "title_template": "标题格式：{{MSG_TITLE}}",
+    "content_template": "这是发送的消息：{{MSG_CONTENT}}"
+  },
+  "feishu_app": {
+    "enable": false,
+    "app_id": "REPLACE_ME",
+    "app_secret": "REPLACE_ME",
+    "receive_id": "REPLACE_ME",
+    "receive_id_type": "REPLACE_ME",
+    "msg_type": "interactive",
+    "title_template": "标题格式：{{MSG_TITLE}}",
+    "content_template": "这是发送的消息：{{MSG_CONTENT}}"
+  },
+  "gotify": {
+    "enable": false,
+    "server": "REPLACE_ME",
+    "ssl_verify": false,
+    "priority": "REPLACE_ME",
+    "title_template": "标题格式：{{MSG_TITLE}}",
+    "content_template": "这是发送的消息：{{MSG_CONTENT}}"
+  },
+  "dingtalk_group_robot": {
+    "enable": false,
+    "webhook": "REPLACE_ME",
+    "secret": "REPLACE_ME",
+    "title_template": "标题格式：{{MSG_TITLE}}",
+    "content_template": "这是发送的消息：{{MSG_CONTENT}}"
+  },
+  "dingtalk_inner_robot": {
+    "enable": false,
+    "app_key": "REPLACE_ME",
+    "app_secret": "REPLACE_ME",
+    "title_template": "标题格式：{{MSG_TITLE}}",
+    "content_template": "这是发送的消息：{{MSG_CONTENT}}"
+  }
+}
